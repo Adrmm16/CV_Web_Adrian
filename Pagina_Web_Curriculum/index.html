@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Adrian Molina</title>
+    <link rel="stylesheet" href="CSS/Inicio.css">
+</head>
+<body>
+
+    <header>
+        
+    </header>
+
+    <div class="banner-foto">
+        <img src="Imagenes/FotoCV.png" alt="Adrian Molina">
+    </div>
+
+    <nav>
+        <a href="index.html" id="link-inicio">INICIO</a>
+        <a href="Estudios_Realizados.html" id="link-estudios">ESTUDIOS</a>
+        <a href="Experiencia.html" id="link-experiencia">EXPERIENCIAS</a>
+        <a href="Titulos.html" id="link-titulos">TÍTULOS</a>
+        <a href="mailto:molinamartinezadrian2@gmail.com" id="link-contacto">CONTACTO</a>
+    </nav>
+
+    <main>
+        <h2 id="mi-nombre">Adrian Molina Martinez</h2>
+        
+        <div class="idioma-box">
+            <label for="lang" id="label-idioma">Seleccionar idioma: </label>
+            <select id="lang" onchange="cambiarTexto()">
+                <option value="es">Español</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+
+        <p id="biografia">
+            Mi nombre es Adrian y soy titulado en Grado medio de Instalaciones eléctricas y automáticas. 
+            Me gusta todo lo relacionado con el ámbito de la electricidad, por eso me formé en ello 
+            y espero en un futuro aplicar todos los conocimientos adquiridos durante mi formación.
+        </p>
+    </main>
+
+    <footer id="pie-pagina">
+    </footer>
+
+    <script>
+        function cambiarTexto() {
+            var selector = document.getElementById("lang").value;
+            
+            
+            var biografia = document.getElementById("biografia");
+            var inicio = document.getElementById("link-inicio");
+            var estudios = document.getElementById("link-estudios");
+            var experiencia = document.getElementById("link-experiencia");
+            var titulos = document.getElementById("link-titulos");
+            var contacto = document.getElementById("link-contacto");
+            var footer = document.getElementById("pie-pagina");
+            var labelIdioma = document.getElementById("label-idioma");
+
+            if (selector === "en") {
+               
+                biografia.innerText = "My name is Adrian and I have a degree in Electrical and Automatic Installations. I like everything related to the field of electricity, that's why I trained in it and I hope in the future to apply all the knowledge acquired during my training.";
+inicio.innerText = "HOME";
+ estudios.innerText = "STUDIES";
+experiencia.innerText = "EXPERIENCE";
+  titulos.innerText = "DEGREES";
+  contacto.innerText = "CONTACT";
+  footer.innerText = "ADRIAN MOLINA MARTINEZ - ACADEMIC YEAR 2025/2026";
+labelIdioma.innerText = "Select language: ";
+            } else {
+             
+                biografia.innerText = "Mi nombre es Adrian y soy titulado en Grado medio de Instalaciones eléctricas y automáticas. Me gusta todo lo relacionado con el ámbito de la electricidad, por eso me formé en ello y espero en un futuro aplicar todos los conocimientos adquiridos durante mi formación.";
+ inicio.innerText = "INICIO";
+estudios.innerText = "ESTUDIOS";
+ experiencia.innerText = "EXPERIENCIAS";
+titulos.innerText = "TÍTULOS";
+ contacto.innerText = "CONTACTO";
+ footer.innerText = "ADRIAN MOLINA MARTINEZ - CURSO 2025/2026";
+     labelIdioma.innerText = "Seleccionar idioma: ";
+            }
+        }
+    </script>
+
+</body>
+</html>
+   

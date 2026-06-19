@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>WEB CLASE - Contacto</title>
+    <link rel="stylesheet" href="CSS/Estudios.CSS">
+</head>
+<body>
+
+    <header>
+        <h1></h1>
+    </header>
+
+    <div class="banner-foto">
+        <img src="Imagenes/FotoCV.png" width="100" alt="Adrian">
+    </div>
+
+    <nav>  <a href="index.html" id="link-inicio">INICIO</a>
+  <a href="Estudios_Realizados.html" id="link-estudios">ESTUDIOS</a>
+  <a href="Experiencia.html" id="link-experiencia">EXPERIENCIAS</a>
+ <a href="Titulos.html" id="link-titulos">TÍTULOS</a>
+<a href="mailto:molinamartinezadrian2@gmail.com" id="link-contacto">CONTACTO</a>
+    </nav>
+
+    <main>
+        <h2 id="mi-nombre">Adrian Molina Martinez</h2>
+
+        <div class="idioma-box">
+            <label id="label-idioma">Seleccionar idioma: </label>
+            <select id="lang" onchange="cambiarTexto()">
+        <option value="es">Español</option>
+        <option value="en">English</option>
+    </select>
+        </div>
+
+        <div class="Principal">
+            <div class="Articulos">
+          <h3 id="h3-contacto">Información de Contacto</h3>
+         <p id="p-contacto">Si al pulsar en el menú no se abre tu correo, puedes escribirme directamente a:</p>
+      <p><strong>Email:</strong> <a href="mailto:molinamartinezadrian2@gmail.com">molinamartinezadrian2@gmail.com</a></p>
+     </div>
+     </div>
+    </main>
+
+    <footer>
+        <p><b id="texto-pie"></b></p>
+    </footer>
+
+    <script>
+        function cambiarTexto() {
+            var selector = document.getElementById("lang").value;
+     document.getElementById("link-inicio").innerText = selector === "en" ? "HOME" : "INICIO";
+ document.getElementById("link-estudios").innerText = selector === "en" ? "STUDIES" : "ESTUDIOS";
+  document.getElementById("link-experiencia").innerText = selector === "en" ? "EXPERIENCE" : "EXPERIENCIAS";
+ document.getElementById("link-titulos").innerText = selector === "en" ? "DEGREES" : "TÍTULOS";
+  document.getElementById("link-contacto").innerText = selector === "en" ? "CONTACT" : "CONTACTO";
+  document.getElementById("label-idioma").innerText = selector === "en" ? "Select language: " : "Seleccionar idioma: ";
+   document.getElementById("h3-contacto").innerText = selector === "en" ? "Contact Information" : "Información de Contacto";   document.getElementById("p-contacto").innerText = selector === "en" ? "If your email does not open when clicking the menu, write to me at:" : "Si al pulsar en el menú no se abre tu correo, puedes escribirme directamente a:";
+            document.getElementById("texto-pie").innerText = selector === "en" ? "ADRIAN MOLINA MARTINEZ - ACADEMIC YEAR 2025/2026" : "ADRIAN MOLINA MARTINEZ - CURSO 2025/2026";
+        }
+    </script>
+</body>
+</html>

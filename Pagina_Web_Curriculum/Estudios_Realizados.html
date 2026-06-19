@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>WEB CLASE</title>
+    <link rel="stylesheet" href="CSS/Estudios.CSS">
+</head>
+<body>
+
+    <header>
+        <h1>IES HIMILCE</h1>
+    </header>
+
+    <div class="banner-foto">
+        <img src="Imagenes/FotoCV.png" width="100" alt="Adrian">
+    </div>
+
+    <nav>
+        <a href="index.html" id="link-inicio">INICIO</a>
+        <a href="Estudios_Realizados.html" id="link-estudios">ESTUDIOS</a>
+        <a href="Experiencia.html" id="link-experiencia">EXPERIENCIAS</a>
+        <a href="Titulos.html" id="link-titulos">TÍTULOS</a>
+        <a href="mailto:molinamartinezadrian2@gmail.com" id="link-contacto">CONTACTO</a>
+    </nav>
+
+    <main>
+        <h2 id="mi-nombre">Adrian Molina Martinez</h2>
+
+        <div class="idioma-box">
+            <label id="label-idioma">Seleccionar idioma: </label>
+            <select id="lang" onchange="cambiarTexto()">
+                <option value="es">Español</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+
+        <div class="Principal">
+            
+            <div class="Articulos">
+                <h3 id="tit-superior">Grado Superior en Automatización y Robótica Industrial</h3>
+                <p><b>Fecha:</b> 2024 - 2027</p>
+                <p><b>Centro:</b> IES Himilce</p>
+                <img src="Imagenes/Himilce.jpg" width="200">
+            </div>
+
+            <div class="Articulos">
+                <h3 id="tit-medio">Grado Medio en Instalaciones Eléctricas y Automáticas</h3>
+                <p><b>Fecha:</b> 2021 - 2024</p>
+                <p><b>Centro:</b> IES Himilce</p>
+                <img src="Imagenes/Himilce.jpg" width="200">
+            </div>
+
+            <div class="Articulos">
+                <h3 id="tit-eso">Educación Secundaria Obligatoria (ESO)</h3>
+                <p><b>Fecha:</b> 2018 - 2021</p>
+                <p><b>Centro:</b> IES Pablo de Olavide</p>
+                <img src="Imagenes/Olavide.jpg" width="200">
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="pie-pagina">
+        <p><b></b></p>
+    </footer>
+
+    <script>
+        function cambiarTexto() {
+            var selector = document.getElementById("lang").value;
+            
+            // Elementos del menú
+            var inicio = document.getElementById("link-inicio");
+            var estudios = document.getElementById("link-estudios");
+            var experiencia = document.getElementById("link-experiencia");
+            var titulos = document.getElementById("link-titulos");
+            var contacto = document.getElementById("link-contacto");
+            
+            // Elementos de la página
+            var pie = document.getElementById("pie-pagina");
+            var label = document.getElementById("label-idioma");
+            var t1 = document.getElementById("tit-superior");
+            var t2 = document.getElementById("tit-medio");
+            var t3 = document.getElementById("tit-eso");
+
+            if (selector === "en") {
+                inicio.innerText = "HOME";
+                estudios.innerText = "STUDIES";
+                experiencia.innerText = "EXPERIENCE";
+                titulos.innerText = "DEGREES";
+                contacto.innerText = "CONTACT";
+                label.innerText = "Select language: ";
+                pie.innerHTML = "<p><b>ADRIAN MOLINA MARTINEZ - ACADEMIC YEAR 2025/2026</b></p>";
+                
+                t1.innerText = "Higher Degree in Industrial Automation and Robotics";
+                t2.innerText = "Intermediate Degree in Electrical and Automatic Installations";
+                t3.innerText = "Compulsory Secondary Education (ESO)";
+            } else {
+                inicio.innerText = "INICIO";
+                estudios.innerText = "ESTUDIOS";
+                experiencia.innerText = "EXPERIENCIAS";
+                titulos.innerText = "TÍTULOS";
+                contacto.innerText = "CONTACTO";
+                label.innerText = "Seleccionar idioma: ";
+                pie.innerHTML = "<p><b>ADRIAN MOLINA MARTINEZ - CURSO 2025/2026</b></p>";
+
+                t1.innerText = "Grado Superior en Automatización y Robótica Industrial";
+                t2.innerText = "Grado Medio en Instalaciones Eléctricas y Automáticas";
+                t3.innerText = "Educación Secundaria Obligatoria (ESO)";
+            }
+        }
+    </script>
+
+</body>
+</html>

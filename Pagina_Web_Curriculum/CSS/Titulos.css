@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #FFFFFF;
+}
+header {
+    background-color: #A3D1E3; 
+    border: 6px solid #5D9191; 
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+}
+.banner-foto {
+    text-align: left;
+    margin: 10px 15px;
+}
+
+.banner-foto img {
+    width: 150px;
+    border: 2px solid #000000;
+}
+nav {
+    background-color: #3F99CC;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+}
+.idioma-box {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #B6C0F2; 
+    border-radius: 5px;
+}
+.Principal {
+    padding: 20px;
+}
+.Articulos {
+    border: 1px solid black;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+.Articulos h3 {
+    color: #2e4d23; 
+    margin-top: 0;
+}
+.Articulos img {
+    border: 2px solid #5D9191;
+    border-radius: 4px;
+    transition: transform 0.3s;
+    margin-top: 10px;
+}
+
+.Articulos img:hover {
+    transform: scale(1.05); 
+    cursor: pointer;
+}
+footer {
+    background-color: #7AB5BF; 
+    border: 6px solid #5D9191; 
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    clear: both;
+}

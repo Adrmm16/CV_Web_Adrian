@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>WEB CLASE - Experiencia</title>
+    <link rel="stylesheet" href="CSS/Experiencia.css">
+</head>
+<body>
+
+    <header>
+    </header>
+
+    <div class="banner-foto">
+        <img src="Imagenes/FotoCV.png" width="100" alt="Adrian">
+    </div>
+
+    <nav>
+  <a href="index.html" id="link-inicio">INICIO</a>
+ <a href="Estudios_Realizados.html" id="link-estudios">ESTUDIOS</a>
+      <a href="Experiencia.html" id="link-experiencia">EXPERIENCIAS</a>
+  <a href="Titulos.html" id="link-titulos">TÍTULOS</a>
+ <a href="mailto:molinamartinezadrian2@gmail.com" id="link-contacto">CONTACTO</a>
+    </nav>
+
+    <main>
+        <h2 id="mi-nombre">Adrian Molina Martinez</h2>
+
+        <div class="idioma-box">
+      <label id="label-idioma">Seleccionar idioma: </label>
+            <select id="lang" onchange="cambiarTexto()">
+                <option value="es">Español</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+
+        <div class="Principal">
+            <div class="Articulos">
+          <h3 id="exp-1">INSTALADOR ELECTRICISTA </h3>
+         <p><b>Empresa:</b> Electroclima y Solar (La Carolina)</p>
+         <p><b>Fecha:</b> 24/03/2025 - 13/06/2025</p>
+     <p><b id="desc-label-1">Descripción:</b></p>
+                <ul id="lista-1">
+         <li>Instale y repare Instalaciones eléctricas Tanto cableado como motores.</li>
+      <li>Realice mantenimiento a diversos equipos eléctricos.</li>
+             <li>Intérprete planos y esquemas eléctricos para su correcta instalación.</li>
+          <li>Realice Instalaciones fotovoltaicas y aires acondicionados.</li>
+                </ul>
+            </div>
+
+            <div class="Articulos">
+                <h3 id="exp-2">INSTALADOR ELECTRICISTA</h3>
+    <p><b>Empresa:</b> Ayuntamiento de La Carolina (Jaén) </p>
+         <p><b>Fecha:</b> 24/04/2023 - 16/06/2023 </p>
+        <p><b id="desc-label-2">Descripción:</b></p>
+                <ul id="lista-2">
+          <li>Realice instalaciones y mantenimientos de cableados eléctricos.</li>
+              <li>Realice Instalaciones de cuadros eléctricos.</li>
+             <li>Interprete esquemas y planos eléctricos para su instalación.</li>
+                </ul>
+            </div>
+            
+            <div class="Articulos">
+                <h3 id="exp-3">INSTALADOR DE AUTOMATISMOS Y AUTOMATIZACION</h3>
+    <p><b>Empresa:</b>AERYS </p>
+         <p><b>Fecha:</b> 01/03/2023 - 01/05/2023 </p>
+        <p><b id="desc-label-3">Descripción:</b></p>
+                <ul id="lista-3">
+          <li>Realice instalaciones y mantenimientos de cableados eléctricos.</li>
+              <li>Realice mecanizado de cuadros eléctricos.</li>
+             <li>Interprete esquemas y planos eléctricos para su instalación.</li>
+              <li>Realice instalaciones neumaticas</li>
+             <li>Realice instalaciones de automatismos electricos</li>
+                </ul>
+            </div>
+        </div> </main> <footer>
+        <p><b id="texto-pie"></b></p>
+    </footer>
+
+    <script>
+        function cambiarTexto() {
+            var selector = document.getElementById("lang").value;
+            
+  document.getElementById("link-inicio").innerText = selector === "en" ? "HOME" : "INICIO";
+ document.getElementById("link-estudios").innerText = selector === "en" ? "STUDIES" : "ESTUDIOS";
+ document.getElementById("link-experiencia").innerText = selector === "en" ? "EXPERIENCE" : "EXPERIENCIAS";
+ document.getElementById("link-titulos").innerText = selector === "en" ? "DEGREES" : "TÍTULOS";
+ document.getElementById("link-contacto").innerText = selector === "en" ? "CONTACT" : "CONTACTO";
+           
+      document.getElementById("label-idioma").innerText = selector === "en" ? "Select language: " : "Seleccionar idioma: ";
+     document.getElementById("texto-pie").innerText = selector === "en" ? "ADRIAN MOLINA MARTINEZ - ACADEMIC YEAR 2025/2026" : "ADRIAN MOLINA MARTINEZ - CURSO 2025/2026";
+            
+      document.getElementById("desc-label-1").innerText = selector === "en" ? "Description:" : "Descripción:";
+         document.getElementById("desc-label-2").innerText = selector === "en" ? "Description:" : "Descripción:";
+      document.getElementById("exp-1").innerText = selector === "en" ? "ELECTRICAL INSTALLER" : "INSTALADOR ELECTRICISTA";
+     document.getElementById("exp-2").innerText = selector === "en" ? "ELECTRICAL INSTALLER" : "INSTALADOR ELECTRICISTA";
+document.getElementById("exp-3").innerText = selector === "en" ? "AUTOMATION AND AUTOMATION INSTALLER" : "INSTALADOR DE AUTOMATISMOS Y AUTOMATIZACION";
+            
+     var lista1 = document.getElementById("lista-1");
+            var lista2 = document.getElementById("lista-2");
+            var lista3 = document.getElementById("lista-3");
+
+            if (selector === "en") {
+      lista1.innerHTML = "<li>Installed and repaired electrical installations (wiring and motors).</li><li>Maintained various electrical equipment.</li><li>Interpreted electrical plans and diagrams.</li><li>Performed photovoltaic and air conditioning installations.</li>";
+       lista2.innerHTML = "<li>Performed electrical wiring installation and maintenance.</li><li>Installed electrical panels.</li><li>Interpreted electrical diagrams and plans for installation.</li>";
+        lista3.innerHTML = "<li>Perform installations and maintenance of electrical wiring.</li><li>Perform machining of electrical panels.</li><li>Interpret electrical diagrams and plans for your installation.</li><li>Perform pneumatic installations</li><li>Carry out electrical automation installations</li>";
+                
+            } else {
+      lista1.innerHTML = "<li>Instale y repare Instalaciones eléctricas Tanto cableado como motores.</li><li>Realice mantenimiento a diversos equipos eléctricos.</li><li>Intérprete planos y esquemas eléctricos para su correcta instalación.</li><li>Realice Instalaciones fotovoltaicas y aires acondicionados.</li>";
+    lista2.innerHTML = "<li>Realice instalaciones y mantenimientos de cableados eléctricos.</li><li>Realice Instalaciones de cuadros eléctricos.</li><li>Interprete esquemas y planos eléctricos para su instalación.</li>";
+    lista3.innerHTML = " <li>Realice instalaciones y mantenimientos de cableados eléctricos.</li><li>Realice mecanizado de cuadros eléctricos.</li><li>Interprete esquemas y planos eléctricos para su instalación.</li><li>Realice instalaciones neumaticas</li><li>Realice instalaciones de automatismos electricos</li>";
+            }
+        }
+    </script>
+</body>
+</html>
